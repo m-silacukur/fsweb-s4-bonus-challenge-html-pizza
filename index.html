@@ -1,26 +1,289 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<link rel="stylesheet" href="reset.css">
+<link rel="stylesheet" href="style.css">
 
-  <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="./workintech.svg" />
-    <link rel="stylesheet" href="./style.css">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Workintech + 🍕</title>
-  </head>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Quattrocento:wght@400;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Satisfy&display=swap" rel="stylesheet">
+<title>Pizza Art</title>
 
-  <body>
-    <div id="app">
-      <div>
-        <a href="https://github.com/Workintech/fsweb-s5-bonus-challenge-html-pizza" target="_blank">
-          <img src="./workintech.svg" class="logo" alt="Workintech logo">
-        </a>
-        <h1>Hello Coder!</h1>
-        <p class="read-the-docs">
-          Click on the Workintech logo to see the Readme of the project
-        </p>
+</head>
+<body>
+ <header class="page-header">
+    <div class="site-header">
+      <img src="public/assets/iteration-1/logo.svg" alt="logo">
+    </div>
+  </header>
+
+<main>
+<section class="hero">
+  <div class="hero-content">
+  <p>fırsatı kaçırma</p>
+  <h1>KOD ACIKTIRIR<br>PİZZA, DOYURUR</h1>
+  <button>ACIKTIM</button>
+  </div>
+</section>
+
+<section class="categories">
+  <ul class="categories-list">
+
+    <li class="category-item">
+      <a href="#">
+        <img src="public/assets/iteration-2/icons/1.svg" alt="Kore">
+        <span>YENİ! Kore</span>
+      </a>
+    </li>
+
+    <li class="category-item">
+      <a href="#">
+        <img src="public/assets/iteration-2/icons/2.svg" alt="Pizza">
+        <span>Pizza</span>
+      </a>
+    </li>
+
+    <li class="category-item">
+      <a href="#">
+        <img src="public/assets/iteration-2/icons/3.svg" alt="Burger">
+        <span>Burger</span>
+      </a>
+    </li>
+
+    <li class="category-item">
+      <a href="#">
+        <img src="public/assets/iteration-2/icons/4.svg" alt="Kızartmalar">
+        <span>Kızartmalar</span>
+      </a>
+    </li>
+
+    <li class="category-item">
+      <a href="#">
+        <img src="public/assets/iteration-2/icons/5.svg" alt="Fast food">
+        <span>Fast food</span>
+      </a>
+    </li>
+
+    <li class="category-item">
+      <a href="#">
+        <img src="public/assets/iteration-2/icons/6.svg" alt="Gazlı içecek">
+        <span>Gazlı içecek</span>
+      </a>
+    </li>
+
+  </ul>
+</section>
+
+<section class="featured">
+  <div class="featured-row">
+
+  
+    <article class="featured-card large">
+      <div class="card-content">
+        <h2 class="title-lg">Özel <br> Lezzetus</h2>
+        <p class="subtitle">Position: Absolute Acı Burger</p>
+        <a class="btn" href="#">SİPARİŞ VER</a>
+      </div>
+    </article>
+
+ 
+    <div class="featured-column">
+
+      <article class="featured-card small dark">
+        <div class="card-content">
+          <h3 class="title-md">Hackathlon <br> Burger Menü</h3>
+          <a class="btn" href="#">SİPARİŞ VER</a>
+        </div>
+      </article>
+
+      <article class="featured-card small light">
+        <div class="card-content">
+          <h3 class="title-md">Çoooook hızlı <br> npm gibi kurye</h3>
+          <a class="btn" href="#">SİPARİŞ VER</a>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<section class="popular">
+  <div class="popular-inner">
+   
+    <header class="popular-header">
+      <p class="popular-eyebrow">en çok paketlenen menüler</p>
+      <h2 class="popular-title">Acıktıran Kodlara Doyuran Lezzetler</h2>
+    </header>
+
+ 
+    <nav class="popular-filters">
+      <a href="#" class="filter-pill">
+        <img src="public/assets/iteration-2/icons/1.svg" alt="Ramen">
+        <span>Ramen</span>
+      </a>
+
+      <a href="#" class="filter-pill filter-pill--active">
+        <img src="public/assets/iteration-2/icons/2.svg" alt="Pizza">
+        <span>Pizza</span>
+      </a>
+
+      <a href="#" class="filter-pill">
+        <img src="public/assets/iteration-2/icons/3.svg" alt="Burger">
+        <span>Burger</span>
+      </a>
+
+      <a href="#" class="filter-pill">
+        <img src="public/assets/iteration-2/icons/4.svg" alt="French fries">
+        <span>French fries</span>
+      </a>
+
+      <a href="#" class="filter-pill">
+        <img src="public/assets/iteration-2/icons/5.svg" alt="Fast food">
+        <span>Fast food</span>
+      </a>
+
+      <a href="#" class="filter-pill">
+        <img src="public/assets/iteration-2/icons/6.svg" alt="Soft drinks">
+        <span>Soft drinks</span>
+      </a>
+    </nav>
+
+    <div class="popular-list">
+      <article class="product-card">
+        <img
+          src="public/assets/iteration-2/pictures/food-1.png"
+          alt="Terminal Pizza"
+          class="product-image"
+        >
+        <h3 class="product-title">Terminal Pizza</h3>
+
+        <div class="product-meta">
+          <span class="rating">4.9</span>
+          <span class="reviews">(200)</span>
+          <span class="price">60₺</span>
+        </div>
+      </article>
+
+      <article class="product-card">
+        <img
+          src="public/assets/iteration-2/pictures/food-2.png"
+          alt="Position Absolute Acı Pizza"
+          class="product-image"
+        >
+        <h3 class="product-title">Position Absolute Acı Pizza</h3>
+
+        <div class="product-meta">
+          <span class="rating">4.9</span>
+          <span class="reviews">(200)</span>
+          <span class="price">60₺</span>
+        </div>
+      </article>
+
+      <article class="product-card">
+        <img
+          src="public/assets/iteration-2/pictures/food-3.png"
+          alt="useEffect Tavuklu Burger"
+          class="product-image"
+        >
+        <h3 class="product-title">useEffect Tavuklu Burger</h3>
+
+        <div class="product-meta">
+          <span class="rating">4.9</span>
+          <span class="reviews">(200)</span>
+          <span class="price">60₺</span>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="footer">
+  <div class="frame">
+   
+    <div class="frame2">
+      <div class="sol">
+        <div class="footer-logo">
+          <img
+            src="public/assets/iteration-2/footer/logo-footer.svg"
+            alt="Teknolojik Yemekler Logosu"
+          />
+        </div>
+
+        <div class="infoliste">
+          <div class="contact-item">
+            <img
+              src="public/assets/iteration-2/footer/icons/icon-1.png"
+              class="icon"
+              alt="Adres"
+            />
+            <span>
+              341 Londonderry Road,<br />
+              Istanbul Türkiye
+            </span>
+          </div>
+
+          <div class="contact-item">
+            <img
+              src="public/assets/iteration-2/footer/icons/icon-2.png"
+              class="icon"
+              alt="Mail"
+            />
+            <span>aciktim@teknolojikyemekler.com</span>
+          </div>
+
+          <div class="contact-item">
+            <img
+              src="public/assets/iteration-2/footer/icons/icon-3.png"
+              class="icon"
+              alt="Telefon"
+            />
+            <span>+90 216 123 45 67</span>
+          </div>
+        </div>
+      </div>
+     
+      <div class="menu">
+        <h3 class="hotmenu">Hot Menu</h3>
+        <span class="menusecenekler">Terminal Pizza</span>
+        <span class="menusecenekler">5 Kişilik Hackathlon Pizza</span>
+        <span class="menusecenekler">useEffect Tavuklu Pizza</span>
+        <span class="menusecenekler">Beyaz Console Frosty</span>
+        <span class="menusecenekler">Testler Geçti Mutlu Burger</span>
+        <span class="menusecenekler">Position Absolute Acı Burger</span>
       </div>
     </div>
-  </body>
+
+    <div class="frame3">
+      <span class="instagram">Instagram</span>
+
+      <div class="fotoğraflar">
+        <img src="public/assets/iteration-2/footer/insta/li-0.png" alt="" />
+        <img src="public/assets/iteration-2/footer/insta/li-1.png" alt="" />
+        <img src="public/assets/iteration-2/footer/insta/li-2.png" alt="" />
+        <img src="public/assets/iteration-2/footer/insta/li-3.png" alt="" />
+        <img src="public/assets/iteration-2/footer/insta/li-4.png" alt="" />
+        <img src="public/assets/iteration-2/footer/insta/li-5.png" alt="" />
+      </div>
+    </div>
+  </div>
+
+  <div class="taban">
+    <span class="tabanyazı">© 2023 Teknolojik Yemekler.</span>
+    <img
+      src="public/assets/iteration-2/footer/icons/Vector.png"
+      alt="x"
+      class="x"
+    />
+
+  </div>
+</footer>
+
+</body>
 
 </html>

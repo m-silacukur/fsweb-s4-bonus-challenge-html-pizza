@@ -1,97 +1,800 @@
-:root {
-  font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
-  line-height: 1.5;
-  font-weight: 400;
 
-  color-scheme: light dark;
-  color: rgba(255, 255, 255, 0.87);
-  background-color: #242424;
-
-  font-synthesis: none;
-  text-rendering: optimizeLegibility;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
-  -webkit-text-size-adjust: 100%;
-}
-
-a {
-  font-weight: 500;
-  color: #646cff;
-  text-decoration: inherit;
-}
-a:hover {
-  color: #535bf2;
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 
 body {
-  margin: 0;
-  display: flex;
-  place-items: center;
-  min-width: 320px;
-  min-height: 100vh;
+  font-family: "Barlow", sans-serif;
 }
 
-h1 {
-  font-size: 3.2em;
-  line-height: 1.1;
-}
-
-#app {
-  max-width: 1280px;
+.hero {
+  position: relative;
+  width: 100%;
+  max-width: 120rem;          
   margin: 0 auto;
-  padding: 2rem;
+  aspect-ratio: 1920 / 1080;  
+  background-color: #CE2829;
+  background-image: url("public/assets/iteration-1/home-banner.png");
+  background-size: cover;
+  background-position: top center;
+  background-repeat: no-repeat;
+}
+
+
+.page-header {
+  position: absolute;
+  top: 3.5rem;
+  left: 0;
+  width: 100%;
+  display: flex; /* logo için flex kullandım*/
+  justify-content: center;
+  z-index: 10;
+}
+
+.site-header img {
+  width: 18rem;     
+  height: 3rem;   
+}
+
+
+/*HERO İÇERİK BLOĞUM*/
+.hero-content {
+  position: absolute;
+  top: 6.5rem;          /* yazı bloğu için en çok oynadığım alan*/
+  left: 50%;
+  transform: translateX(-50%);
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;       /* ögeler arası boşuğu buradan arttırıp azaltıp ayarladım*/
   text-align: center;
 }
 
-.logo {
-  height: 6em;
-  padding: 1.5em;
-  will-change: filter;
-  transition: filter 300ms;
-}
-.logo:hover {
-  filter: drop-shadow(0 0 2em #646cffaa);
-}
-.logo.vanilla:hover {
-  filter: drop-shadow(0 0 2em #f7df1eaa);
+
+.hero-content p {
+  font-family: "Satisfy", cursive;
+  font-size: 1.5rem;        
+  line-height: 2.75rem;   
+  color: #FDC913;
 }
 
-.card {
-  padding: 2em;
+.hero-content h1 {
+  font-family: "Roboto Condensed", sans-serif;
+  font-weight: 300;        
+  font-size: 4rem;    
+  line-height: 1.1;
+  letter-spacing: 0.093rem;
+  color: #fff;
+
+  max-width: 48rem;       
 }
 
-.read-the-docs {
-  color: #888;
-}
-
-button {
-  border-radius: 8px;
-  border: 1px solid transparent;
-  padding: 0.6em 1.2em;
-  font-size: 1em;
+.hero-content button {
+  padding: 0.5rem 3rem;  
+  font-size: 1rem;
+  background-color: #FDC913;
+  border: none;
+  border-radius: 9999px;
   font-weight: 500;
-  font-family: inherit;
-  background-color: #1a1a1a;
   cursor: pointer;
-  transition: border-color 0.25s;
-}
-button:hover {
-  border-color: #646cff;
-}
-button:focus,
-button:focus-visible {
-  outline: 4px auto -webkit-focus-ring-color;
 }
 
-@media (prefers-color-scheme: light) {
-  :root {
-    color: #213547;
+.categories {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  padding: 1rem 0;
+}
+
+
+.categories-list {
+  width: 50rem;
+  display: flex;
+  justify-content: flex-start;   
+  align-items: center;
+  list-style: none;
+  gap: 3.5rem;                   
+}
+
+.category-item a {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;                 
+  text-decoration: none;
+}
+
+
+.category-item img {
+  width: 1.8rem;
+  height: 1.8rem;
+  object-fit: contain;
+}
+
+
+.category-item span {
+  font-family: "Barlow", sans-serif;
+  font-weight: 500;             
+  font-size: 0.8rem;         
+  color: #292929;
+  white-space: nowrap;
+}
+
+
+/* öne çıkan kartlar bölümü*/
+.featured {
+  background-color: #faf5eb;   
+  padding:4rem;
+}
+
+.featured-row {
+  width: 67rem;              
+  margin: 0 auto;              
+  display: flex;              
+  gap: 0.7rem;                
+}
+
+
+.featured-card {
+  border-radius: 1rem;        
+  background-size: cover;      
+  background-position: center; 
+  background-repeat: no-repeat;
+  display: flex;
+}
+
+
+.featured-card.large {
+  width: 33rem;                
+  height: 28rem;               
+  background-image: url("public/assets/iteration-2/cta/kart-1.png");
+  color: #fff;               
+  align-items: center;   
+}
+
+.featured-column {
+  display: flex;
+  flex-direction: column;     
+  gap: 0.6rem;                
+}
+
+
+.featured-card.small {
+  width: 33rem;
+  height: 13.7rem;           
+  padding: 2rem;              
+  justify-content: space-between; 
+  align-items: center;         
+}
+
+.featured-card.small.dark {
+  background-image: url("public/assets/iteration-2/cta/kart-2.png");
+  color: #fff;
+}
+
+.featured-card.small.light {
+  background-image: url("public/assets/iteration-2/cta/kart-3.png");
+  color: #000;
+}
+
+.card-content {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;                
+  padding-left: 1rem;          
+}
+
+
+.title-lg {
+  font-family: "Quattrocento", serif;
+  font-size: 4.5rem;           
+  font-weight: 700;
+  line-height: 4.5rem;
+}
+
+
+.subtitle {
+  font-family: "Barlow", sans-serif;
+  font-size: 1.25rem;       
+  font-weight: 600;
+  margin-top: 1rem;
+}
+
+
+.title-md {
+  font-family: "Barlow", sans-serif;
+  font-size: 2rem;             
+  font-weight: 600;
+  line-height: 2.7rem;
+}
+
+.btn {
+  width: 8.5rem;               
+  height: 3rem;                
+  border-radius: 3rem;        
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: "Barlow";
+  font-weight: 600;
+  font-size: 0.88rem;          
+  text-decoration: none;
+  background-color: #fff;
+  color: #ce2829;
+  margin-top: 1rem;
+}
+
+/*POPULAR BÖLÜMÜ*/
+.popular {
+  background-color: #faf5eb;     
+  padding: 1rem 0 4rem; 
+}
+
+
+.popular-inner {
+  max-width: 66.75rem;        
+  margin: 0 auto;
+}
+
+
+.popular-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 0.75rem;
+  margin-bottom: 1.5rem;
+}
+
+.popular-eyebrow {
+  font-family: "Satisfy";
+  font-size: 2rem;
+  color: #ce2829;
+}
+
+.popular-title {
+  font-family: "Barlow", sans-serif;
+  font-weight: 600;
+  font-size: 2.6rem;
+  color: #1b1b1b;
+}
+
+
+.popular-filters {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin: 1.5rem 0 0;
+  flex-wrap: wrap;               
+}
+
+.filter-pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+  padding: 0 1.8rem;               
+  height: 4.1rem;
+  border-radius: 2rem;
+  background-color: #ffffff;
+  color: #000;
+  font-family: "Barlow", sans-serif;
+  font-size: 1.1rem;
+  font-weight: 500;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.filter-pill img {
+  width: 2rem;
+  height: 2rem;
+  object-fit: contain;
+}
+
+.filter-pill--active {
+  background-color: #292929;
+  color: #ffffff;
+}
+
+
+.popular-list {
+  margin-top: 3rem;
+  display: flex;
+  justify-content: space-between;
+  gap: 1.5rem;
+}
+
+.product-card {
+  flex: 1 1 0;
+  max-width: 20.8rem;           
+  background-color: #ffffff;
+  border-radius: 1rem;
+  padding: 0 2rem 1.5rem;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+
+.product-image {
+  width: 270.67px;              
+  height: 265px;
+  margin: 2rem auto 0;
+  display: block;
+  object-fit: contain;
+}
+
+
+.product-title {
+  margin-top: 1rem;
+  font-family: "Barlow", sans-serif;
+  font-weight: 600;
+  font-size: 1.3rem;
+}
+
+
+.product-meta {
+  margin-top: 0.5rem;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  font-family: "Barlow", sans-serif;
+  font-size: 1rem;
+}
+
+.rating {
+  color: #1B1B1BB2;
+  font-weight: 600;
+}
+
+.reviews {
+  margin-left: 3.5rem;          
+  color: #1B1B1BB2;
+  font-weight: 600;
+}
+
+.price {
+  margin-left: auto;             
+  font-weight: 700;
+}
+
+/*FOOTER*/
+
+.footer {
+  background-color: #1a1a1a;
+  color: #ffffff;
+  font-family: "Barlow", sans-serif;
+  padding-top: 1rem;            
+}
+
+.frame {
+  max-width: 66.6rem;          
+  margin: 0 auto 5.5rem;      
+  display: flex;
+  gap: 4rem;
+}
+
+
+.frame2 {
+  display: flex;
+  flex-direction: row;
+  gap: 4rem;
+  flex: 1;
+}
+
+.sol {
+  display: flex;
+  flex-direction: column;
+   padding-top: 4rem;
+}
+
+.footer-logo img {
+  width: 160px;                
+  height: auto;
+  display: block;
+}
+
+.infoliste {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  line-height: 2rem;
+  margin-top: 3rem;
+  font-weight: 400;
+}
+
+.contact-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.icon {
+  width: 28px;
+  height: 28px;
+  flex-shrink: 0;
+}
+
+.menu {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding-left: 4rem;
+  margin-top: 7rem;  
+  color: #ffffff;
+}
+
+.hotmenu {
+  font-weight: 500;
+  font-size: 1.5rem;
+  line-height: 2rem;
+  padding-bottom: 1.5rem;
+}
+
+.menusecenekler {
+  font-weight: 400;
+  font-size: 1.1rem;
+  line-height: 2.5rem;
+}
+
+.frame3 {
+  display: flex;
+  flex-direction: column;
+  width: 21rem;
+  justify-content: space-between;
+  margin-left: auto;
+  margin-top: 7rem;
+  margin-bottom: auto;
+  gap: 2.2rem;
+}
+
+.instagram {
+  font-weight: 500;
+  font-size: 1.5rem;
+}
+
+.fotoğraflar {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.5rem;
+}
+
+.fotoğraflar img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 0.25rem;
+}
+
+.taban {
+  border-top: 1px solid #333333;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 66.6rem;
+  margin: 0 auto;
+  height: 80px;
+}
+
+.tabanyazı {
+  font-weight: 400;
+}
+
+.x {
+  width: 1.2rem;
+  height: 1rem;
+}
+
+
+
+@media (max-width: 540px) {
+
+  
+  * {
+    box-sizing: border-box;
+  }
+
+  body {
+    margin: 0;
+    overflow-x: hidden;
+    background-color: #faf5eb; 
+  }
+
+  main {
+    padding: 0; 
+  }
+
+  .page-header {
+    top: 1.5rem;
+  }
+
+  .site-header img {
+    width: 10rem;
+    height: auto;
+  }
+
+  .hero {
+    width: 100%;
+    max-width: 100%;
+    margin: 0;
+    aspect-ratio: auto;
+    height: auto;
+    min-height: 100vh;
+    padding: 4.5rem 1.5rem 3rem;
+    background-size: cover;
+    background-position: bottom center; 
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+  }
+
+  .hero-content {
+    position: static;
+    top: auto;
+    left: auto;
+    transform: none;
+
+    max-width: 19rem;  
+    width: 100%;
+    margin: 0 auto;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 1.4rem;        
+  }
+
+  .hero-content p {
+    font-family: "Satisfy";
+    font-size: 1.2rem;
+    line-height: 1.8rem;
+    color: #fdc913;
+    margin-bottom: 0.1rem;
+  }
+
+  .hero-content h1 {
+    font-family: "Roboto Condensed";
+    font-weight: 300;
+    font-size: 2.4rem;      
+    line-height: 2.9rem;
+    letter-spacing: 0.09rem;
+    text-transform: uppercase;
+    color: #ffffff;
+  }
+
+  
+  .hero-content button {
+    width: 12rem;           
+    height: 3.5rem;         
+    border-radius: 50px;
+
+    background-color: #fdc913;
+    border: none;
+    cursor: pointer;
+
+    font-family: "Barlow";
+    font-weight: 600;
+    font-size: 1.2rem;
+    line-height: 3.5rem;
+  }
+ 
+
+  
+  .categories {
+    padding: 1.5rem 1.5rem;
     background-color: #ffffff;
   }
-  a:hover {
-    color: #747bff;
+
+  .categories-list {
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    justify-content: center;
   }
-  button {
-    background-color: #f9f9f9;
+
+  .category-item {
+    width: 45%;        
   }
+
+  .category-item a {
+    justify-content: center;
+  }
+
+  .category-item img {
+    width: 1.5rem;
+    height: 1.5rem;
+  }
+
+  .category-item span {
+    font-size: 0.9rem;
+  }
+
+ 
+.featured {
+  background-color: #faf5eb;
+  padding: 2rem 1rem 3rem;
 }
+
+
+.featured-row {
+  width: 100%;
+  display: flex;          
+  flex-direction: column;
+  gap: 1.2rem;
+}
+
+.featured-card.large,
+.featured-card.small {
+  width: 100%;
+  border-radius: 1rem;
+}
+
+.featured-card.large {
+  height: auto;           
+  min-height: 16rem;
+  padding: 1.8rem 1.5rem;
+  align-items: center;
+}
+
+.featured-card.small {
+  height: auto;
+  padding: 1.5rem;
+}
+
+.card-content {
+  padding-left: 0;
+}
+
+.title-lg {
+  font-size: 2.2rem;
+  line-height: 2.4rem;
+}
+
+.subtitle {
+  font-size: 1rem;
+  margin-top: 0.5rem;
+}
+
+.title-md {
+  font-size: 1.4rem;
+  line-height: 2rem;
+}
+
+  .popular {
+    background-color: #faf5eb;
+    padding: 2rem 0 3rem;
+  }
+
+  .popular-inner {
+    max-width: 100%;
+    padding: 0 1rem;
+  }
+
+  .popular-header {
+    margin-bottom: 1.5rem;
+    text-align: center;
+  }
+
+  .popular-eyebrow {
+    font-size: 1.3rem;
+  }
+
+  .popular-title {
+    font-size: 1.7rem;
+    line-height: 2.2rem;
+  }
+
+  .popular-filters {
+    flex-wrap: wrap;
+    gap: 0.7rem;
+    justify-content: center;
+  }
+
+  .filter-pill {
+    width: 45%;
+    padding: 0 1rem;
+    height: 3.2rem;
+    font-size: 0.95rem;
+  }
+
+  .filter-pill img {
+    width: 1.4rem;
+    height: 1.4rem;
+  }
+
+  .popular-list {
+    flex-direction: column;
+    gap: 1.5rem;
+    margin-top: 2rem;
+  }
+
+  .product-card {
+    max-width: 100%;
+    padding: 0 1.5rem 1.5rem;
+    margin: 0 auto;
+  }
+
+  .product-image {
+    width: 200px;
+    height: auto;
+    margin: 1.5rem auto 0.5rem;
+  }
+
+  .product-title {
+    font-size: 1.1rem;
+  }
+
+  .product-meta {
+    font-size: 0.95rem;
+  }
+
+  .reviews {
+    margin-left: 2rem;
+  }
+
+  .footer {
+    background-color: #1a1a1a;
+    color: #ffffff;
+    padding-top: 2rem;
+  }
+
+  .frame {
+    max-width: 100%;
+    margin: 0 auto 2.5rem;
+    flex-direction: column;
+    gap: 2rem;
+    padding: 0 1rem;
+  }
+
+  .frame2 {
+    flex-direction: column;
+    gap: 2rem;
+  }
+
+  .sol {
+    padding-top: 0;
+  }
+
+  .footer-logo img {
+    width: 140px;
+  }
+
+  .infoliste {
+    margin-top: 1.5rem;
+  }
+
+  .menu {
+    padding-left: 0;
+    margin-top: 1rem;
+  }
+
+  .frame3 {
+    width: 100%;
+    margin-top: 1rem;
+  }
+
+  .fotoğraflar {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 0.4rem;
+  }
+
+  .taban {
+    max-width: 100%;
+    padding: 0 1rem;
+    height: auto;
+    min-height: 3.5rem;
+    font-size: 0.8rem;
+  }
+
+  .x {
+    width: 1rem;
+    height: auto;
+  }
+  
+}
+
